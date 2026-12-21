@@ -118,3 +118,11 @@ For the archived software, datasets, logs, and reproducibility materials, please
   url       = {https://doi.org/10.5281/zenodo.20927007}
 }
 ```
+
+---
+
+## License
+
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) covers the thesis manuscript, figures, design assets, and other materials in this repository to the extent that Hanchen Li has the right to license them.
+
+Third-party materials, including those reproduced in the thesis, remain subject to their own terms. Separate license notices take precedence for the materials they cover.
